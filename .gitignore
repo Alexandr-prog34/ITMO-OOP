@@ -365,8 +365,6 @@ FodyWeavers.xsd
 
 # Local editor and agent settings
 .vscode/
-.codex/
-.agents/
 .aws/
 
 # Local secrets (keep a shareable environment template)
