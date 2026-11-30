@@ -362,3 +362,23 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local editor and agent settings
+.vscode/
+.codex/
+.agents/
+.aws/
+
+# Local secrets (keep a shareable environment template)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local archives and exported copies
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
